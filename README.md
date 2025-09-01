@@ -122,7 +122,7 @@ replication studies, we have conducted a series of pretests and assessments of
 potential sources of error. These analyses are reported in the documents linked
 below.
 
-- [Differntial Effects on BIF Items](reports/CLIMR_bif_report.md)
+- [Differential Effects on BIF Items](reports/CLIMR_bif_report.md)
 - [Relevance of BIF Items to Target Event](reports/CLIMR_action-relevance-pretest_report.md)
 - [Valence of BIF Response Options](reports/CLIMR_bif-valence-pretest_report.md)
 - [Pretest of Social Distance Manipulation](reports/CLIMR_social-distance-pretest_report.md)
