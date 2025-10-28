@@ -21,6 +21,11 @@ The CLIMR project is a collaboration of 78 labs, across 27 countries, featuring
 
 ![A summary of the CLIMR project](figures/climr_project-tracker.png)
 
+## Report of Results
+
+A preprint for the project's main article, reporting the primary results, is
+available on PsyArXiv: https://osf.io/preprints/psyarxiv/wqbhd_v2  
+
 ## Compendium Structure
 
 The CLIMR project compendium comprises two main parts, one hosted on the Open
