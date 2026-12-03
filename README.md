@@ -21,7 +21,11 @@ The CLIMR project is a collaboration of 78 labs, across 27 countries, featuring
 
 ![A summary of the CLIMR project](figures/climr_project-tracker.png)
 
-## Report of Results
+## Reports of Results
+
+The reference for the primary article for this project is as follows:
+
+Calderon, S., Mac Giolla, E., Ask, K., Adler, S. J., Agerström, J., Akpınar, B., Albayrak, N., Alparone, F. R., Amin, S., Aquino, A., Bachet, M., Baisile, B., Bausenhart, K. M., Beylat, M., Bialobrzeska, O., Bloomfield, E. C., Boecker, L., Bonora, M., Brady, S. T., … Luke, T. J. (2026). Effects of Psychological Distance on Mental Abstraction: A Registered Report of Four Tests of Construal-Level Theory. *Advances in Methods and Practices in Psychological Science, 9*(2), 25152459251401177. https://doi.org/10.1177/25152459251401177
 
 A preprint for the project's main article, reporting the primary results, is
 available on PsyArXiv: https://osf.io/preprints/psyarxiv/wqbhd_v2  
