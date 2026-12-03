@@ -84,7 +84,7 @@ automatically downloaded using the parameters in `CLIMR_build-project.R`.
 
 ### Technical Information for Reproducibility
 
-The CLIMR project analysis code was built using R 4.3.2. The packages required
+The CLIMR project analysis code was built using R 4.5.3. The packages required
 for the project are tracked with the `renv` package. Guidance on how to use the
 renv package can be found
 [here](https://docs.posit.co/ide/user/ide/guide/environments/r/renv.html)
